@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+
+<html class="light" lang="pt-BR"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Dra. Ana Lucia Vivas - Pediatria</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&amp;family=Playfair+Display:ital,wght@0,400..900;1,400..900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#1b9688",
+                        "background-light": "#f6f8f6",
+                        "background-dark": "#102216",
+                        "sage": "#66c0b6",
+                        "beige-warm": "#f8f5f2",
+                        "medical-dark": "#0d1b12"
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"],
+                        "serif": ["Playfair Display", "serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        #logo{
+            width: 50px;
+            height: 50px;
+            border-radius: 100%;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .serif-title {
+            font-family: 'Playfair Display', serif;
+        }
+        #img{
+            margin: auto;
+            border-radius: 6%;
+            box-shadow: 10px 10px 25px rgba(0, 0, 0, 0.15);
+        }
+       html {
+  scroll-behavior: smooth;
+}
+        #button{
+            margin-right: 100px;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-medical-dark dark:text-white transition-colors duration-300">
+<!-- Top Navigation Bar -->
+<header class="sticky top-0 z-50 w-full border-b border-sage/10 bg-white/80 dark:bg-background-dark/80 backdrop-blur-md">
+<div class="max-w-7xl mx-auto px-6 lg:px-10 h-20 flex items-center justify-between">
+<div class="flex items-center gap-3">
+
+<span class="material-symbols-outlined text-sage text-1xl"><img src="logo.jpg" alt="logo" id="logo"></span>
+
+<div>
+<h2 class="text-medical-dark dark:text-white text-lg font-bold leading-none tracking-tight">Dra. Ana Lucia Vivas</h2>
+<p class="text-[10px] uppercase tracking-widest text-sage font-bold">Pediatria Humanizada</p>
+</div>
+</div>
+<nav class="hidden md:flex items-center gap-8">
+<a class="text-medical-dark dark:text-gray-300 text-sm font-medium hover:text-primary transition-colors" href="#inicio">Início</a>
+    <a class="text-medical-dark dark:text-gray-300 text-sm font-medium hover:text-primary transition-colors" href="#sobre">Sobre</a>
+<a class="text-medical-dark dark:text-gray-300 text-sm font-medium hover:text-primary transition-colors" href="#depoimentos">Depoimentos</a>
+<a class="text-medical-dark dark:text-gray-300 text-sm font-medium hover:text-primary transition-colors" href="#localizacao">Localização</a>
+<a class="text-medical-dark dark:text-gray-300 text-sm font-medium hover:text-primary transition-colors" href="#contato">Contato</a>
+</nav>
+<div class="flex items-center gap-3">
+<a href="https://wa.me/5521970146564?text=Gostaria%20de%20agendar%20minha%20consulta,%20meu%20nome%20é%20" target="_blank">
+    <button class="hidden lg:flex items-center justify-center rounded-xl h-11 px-6 bg-primary text-medical-dark text-sm font-bold hover:shadow-lg hover:shadow-primary/20 transition-all">
+                    Agendar Consulta
+                </button>
+                </a>
+<a href="https://wa.me/5521970146564" target="_blank">
+                <button class="flex size-11 items-center justify-center rounded-xl bg-sage/10 text-sage hover:bg-sage hover:text-white transition-colors">
+<span class="material-symbols-outlined">chat</span>
+</button>
+</a>
+</div>
+</div>
+</header>
+<main>
+<!-- Hero Section -->
+<section class="relative overflow-hidden pt-10 pb-20 lg:pt-20" id="inicio">
+<div class="max-w-7xl mx-auto px-6 lg:px-10">
+<div class="grid lg:grid-cols-2 gap-12 items-center">
+<div class="order-2 lg:order-1 flex flex-col gap-8">
+<div class="flex flex-col gap-4">
+<span class="inline-flex items-center gap-2 text-sage font-bold text-sm tracking-widest uppercase">
+<span class="h-px w-8 bg-sage"></span> Tijuca, Rio de Janeiro
+                            </span>
+<h1 class="serif-title text-medical-dark dark:text-white text-5xl lg:text-7xl font-bold leading-[1.1] tracking-tight">
+                                Cuidado que acolhe, confiança que <span class="italic text-sage">floresce</span>
+</h1>
+<p class="text-lg text-gray-600 dark:text-gray-400 max-w-xl leading-relaxed">
+                                Atendimento pediátrico especializado com um olhar atento e carinhoso, focado no desenvolvimento integral do seu filho.
+                            </p>
+</div>
+<div class="flex flex-wrap gap-4">
+<a href="https://wa.me/5521970146564?text=Gostaria%20de%20agendar%20minha%20consulta,%20meu%20nome%20é%20" target="_blank">
+    <button class="flex min-w-[180px] cursor-pointer items-center justify-center rounded-xl h-14 px-8 bg-primary text-medical-dark text-base font-bold shadow-xl shadow-primary/20 hover:scale-105 transition-transform">
+                                Agendar Consulta
+                            </button>
+                            </a>
+<a href="https://wa.me/5521970146564" target="_blank">
+                            <button class="flex min-w-[180px] cursor-pointer items-center justify-center rounded-xl h-14 px-8 border-2 border-sage/20 bg-transparent text-medical-dark dark:text-white text-base font-bold hover:bg-sage/5 transition-colors">
+                                Falar no WhatsApp
+                            </button>
+                            </a>
+</div>
+<div class="flex items-center gap-4 pt-4">
+<div class="flex -space-x-3">
+<div class="size-10 rounded-full border-2 border-white bg-cover" data-alt="Portrait of a happy mother" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuC9Vn-pJ__CH3NQrGpiOWck9fKNKPo9Txu4mYF6WPq8oa4BKnWPqzIdvxoCjBhnkdlUsXg7YMILP66CzeorLLIvc2bMwfd82WD_bUSLLznNrlbZODqteTYrKGetNy0EorBTBfkscIlJlNObtqTagG0mvF_7T7ezHmqa0E7_zWHjuXRNdK_aAkTU2ax3qI09JdQABHd9aFX56Z_PLC_mDOS0Iv9YspbEo6qd4GIs3-1kqG4HpWc-PeGvCLpblNISZImKR9DeYUyvPf_3')"></div>
+<div class="size-10 rounded-full border-2 border-white bg-cover" data-alt="Portrait of a smiling father" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuATmL_o9GHsV4PCY-r2yjZe0AzzFfPgc7Rod2apL8ervZtHP9d8-5LlJRZOd3fqBKSvHU6WoSTEsZs_36s4Ga5mIRaGFlbLTlRlVRy8CGv_PZLLLFtwfIMY6w8qpni1X8zbTCopvawn6VuI6DQyqpwz-Vk5IYn49q-JdK3ChhUV12_YUv14ZARCIDeQSCAPuFwlzQbSUflVHv77t75WCpuLK8skcSrAHs1UTXH4lkmWzdQrr__CkEx0lzq9_qgD9l8Kl24WLtNQgQ_R')"></div>
+<div class="size-10 rounded-full border-2 border-white bg-cover" data-alt="Portrait of a satisfied parent" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDFANODctScgKGdsb-Jab11mqrv43-amWhsKq5bq0AgVa42V286NGtTw8ujeFc8D6VHXJ_6IGIB-bbSMf4IxwJCHZvD3AcORUTemO8-2L_5Klxi8Iko_6KKoBOrgNsMOVeoaZiwGkfQihV0HR7-J0jRCZPhSWC8R07vNv_xfFwtJ8F6EYNCRPHRnyIa6IitnP4Zvn8bCHMrH5rQXqv-TBpOiA0YRXuGGUvimpyt0rwlgX5IUdvrUr6ltX4esrvFinEmD0cno5vsbTra')"></div>
+</div>
+<p class="text-sm font-medium text-gray-500">Mais de <span class="text-medical-dark dark:text-white font-bold">500 famílias</span> atendidas na Tijuca.</p>
+</div>
+</div>
+
+
+
+<div class="w-full h-full order-1 lg:order-2 bg-center bg-cover" ><img src="img.png" alt="img" id="img"></div>
+</div>
+</div>
+</div>
+
+</section>
+<!-- Features Section -->
+<section class="py-24 bg-white dark:bg-background-dark/50" id="sobre">
+<div class="max-w-7xl mx-auto px-6 lg:px-10">
+<div class="flex flex-col lg:flex-row justify-between items-end gap-8 mb-16">
+<div class="max-w-2xl">
+<h2 class="serif-title text-4xl lg:text-5xl font-bold mb-6 text-medical-dark dark:text-white">
+                            Por que escolher a Dra. Ana Lucia?
+                        </h2>
+<p class="text-lg text-gray-600 dark:text-gray-400">
+                            Excelência médica combinada com um ambiente pensado para o conforto da criança e a tranquilidade dos pais.
+                        </p>
+</div>
+<div class="flex gap-2">
+<div class="bg-sage/10 p-4 rounded-lg flex items-center gap-3">
+<span class="material-symbols-outlined text-sage">verified_user</span>
+<span class="text-sm font-bold uppercase tracking-wider text-sage">CRM-RJ 52786284</span>
+</div>
+</div>
+</div>
+<div class="grid md:grid-cols-3 gap-8">
+<div class="group p-8 rounded-3xl bg-background-light dark:bg-background-dark border border-sage/5 hover:border-primary/50 transition-all hover:shadow-xl hover:shadow-primary/5">
+<div class="size-14 rounded-2xl bg-primary/20 flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-sage text-3xl">favorite</span>
+</div>
+<h3 class="text-xl font-bold mb-3">Atenção Plena</h3>
+<p class="text-gray-600 dark:text-gray-400 leading-relaxed">
+                            Consultas sem pressa, ouvindo cada detalhe da história da criança para um diagnóstico preciso e humano.
+                        </p>
+</div>
+<div class="group p-8 rounded-3xl bg-background-light dark:bg-background-dark border border-sage/5 hover:border-primary/50 transition-all hover:shadow-xl hover:shadow-primary/5">
+<div class="size-14 rounded-2xl bg-primary/20 flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-sage text-3xl">shield</span>
+</div>
+<h3 class="text-xl font-bold mb-3">Segurança Clínica</h3>
+<p class="text-gray-600 dark:text-gray-400 leading-relaxed">
+                            Protocolos atualizados e um ambiente rigorosamente higienizado para garantir a saúde total do seu pequeno.
+                        </p>
+</div>
+<div class="group p-8 rounded-3xl bg-background-light dark:bg-background-dark border border-sage/5 hover:border-primary/50 transition-all hover:shadow-xl hover:shadow-primary/5">
+<div class="size-14 rounded-2xl bg-primary/20 flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-sage text-3xl">person_heart</span>
+</div>
+<h3 class="text-xl font-bold mb-3">Cuidado Humanizado</h3>
+<p class="text-gray-600 dark:text-gray-400 leading-relaxed">
+                            Um olhar que vai além do físico, focando no acolhimento emocional e no bem-estar psicológico da família.
+                        </p>
+</div>
+</div>
+</div>
+</section>
+<!-- Testimonials Section -->
+<section class="py-24 bg-beige-warm dark:bg-background-dark" id="depoimentos">
+<div class="max-w-4xl mx-auto px-6 text-center">
+<span class="text-sage font-bold tracking-[0.2em] uppercase text-xs mb-4 block">Depoimentos</span>
+<h2 class="serif-title text-4xl font-bold mb-12 text-medical-dark dark:text-white">O que dizem as famílias</h2>
+<div class="bg-white dark:bg-background-dark/60 p-10 lg:p-16 rounded-[2.5rem] shadow-2xl shadow-sage/5 relative">
+<span class="material-symbols-outlined text-primary/30 text-8xl absolute -top-4 -left-4 select-none">format_quote</span>
+<div class="flex flex-col items-center gap-8">
+<p class="text-2xl italic text-medical-dark dark:text-gray-200 leading-snug font-medium">
+                            "Atendimento maravilhoso, muito atenciosa! A Dra. Ana Lucia passa uma segurança incrível e trata as crianças com um carinho que nunca vi antes. Recomendo muito!"
+                        </p>
+<div class="flex flex-col items-center gap-4">
+<div class="size-16 rounded-full bg-cover shadow-lg border-2 border-white" data-alt="Portrait of Mariana Silva" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDUKMoR2YklaT6Ld8QcXGKlHMcWDRhGSF6ohGfY1-dfUxjrVOskwpo5TotRUglc5NQVTScdNPGYVKHXF1K3uFc9FMUyxOIZnnXnQEsau0Njm3PI2Ltm_6waRuXkLno0F_o9TqF7aun_h557Q2iaGVzW_c2N_Lgzrkcb2MJ4Lr1FLjiBwm9fvdJEQfKfFIqfCpBsFRXO-zHQTDE2m59TB9GMC7riPqVSlBWlk1gIspQytpfs8d-LFRBhNGlxBcWkkY30EMNz14nV92eb')"></div>
+<div class="text-center">
+<h4 class="font-bold text-lg">Mariana Silva</h4>
+<p class="text-sage text-sm font-medium">Mãe do Pedro (4 anos)</p>
+</div>
+<div class="flex gap-1">
+<span class="material-symbols-outlined text-primary fill-1">star</span>
+<span class="material-symbols-outlined text-primary fill-1">star</span>
+<span class="material-symbols-outlined text-primary fill-1">star</span>
+<span class="material-symbols-outlined text-primary fill-1">star</span>
+<span class="material-symbols-outlined text-primary fill-1">star</span>
+</div>
+</div>
+</div>
+</div>
+<div class="mt-12 flex justify-center gap-4">
+<button class="size-12 rounded-full border border-sage/20 flex items-center justify-center hover:bg-white transition-colors">
+<span class="material-symbols-outlined text-sage">arrow_back</span>
+</button>
+<button class="size-12 rounded-full border border-sage/20 flex items-center justify-center hover:bg-white transition-colors">
+<span class="material-symbols-outlined text-sage">arrow_forward</span>
+</button>
+</div>
+</div>
+</section>
+<!-- CTA / Location Section -->
+<section class="py-24" id="localizacao">
+<div class="max-w-7xl mx-auto px-6 lg:px-10">
+<div class="bg-medical-dark rounded-[3rem] p-12 lg:p-20 overflow-hidden relative">
+<div class="absolute right-0 top-0 h-full w-1/2 bg-gradient-to-l from-primary/10 to-transparent"></div>
+<div class="grid lg:grid-cols-2 gap-16 relative z-10">
+<div class="flex flex-col justify-center gap-8">
+<h2 class="serif-title text-4xl lg:text-6xl text-white font-bold leading-tight">
+                                Pronta para dar o melhor cuidado ao seu filho?
+                            </h2>
+<p class="text-gray-400 text-xl leading-relaxed">
+                                Agende uma consulta hoje mesmo e descubra um novo padrão em atendimento pediátrico na Tijuca.
+                            </p>
+<div class="flex flex-wrap gap-4">
+<a href="https://wa.me/5521970146564?text=Gostaria%20de%20agendar%20minha%20consulta,%20meu%20nome%20é%20" target="_blank">
+    <button class="flex items-center justify-center rounded-xl h-16 px-10 bg-primary text-medical-dark text-lg font-bold hover:scale-105 transition-transform">
+                                    Agendar Consulta
+                                </button>
+                                </a>
+                                <a href="https://www.google.com/maps/place/Dra.+Ana+Lucia+Vivas,+Pediatra/@-22.9259851,-43.235554,17z/data=!3m1!4b1!4m6!3m5!1s0x997f0546471125:0x6244e1acc5c739c0!8m2!3d-22.9259901!4d-43.2329791!16s%2Fg%2F11fn4wchjt?entry=ttu&g_ep=EgoyMDI2MDExMy4wIKXMDSoASAFQAw%3D%3D" target="_blank">
+<button class="flex items-center justify-center rounded-xl h-16 px-6 text-white font-bold hover:underline decoration-primary underline-offset-8">
+                                    Ver localização no Google Maps
+                                </button></a>
+</div>
+</div>
+<div class="rounded-3xl overflow-hidden shadow-2xl border border-white/10 aspect-square">
+<div class="w-full h-full bg-cover bg-center " ><iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3674.6579147755574!2d-43.23555402594983!3d-22.925985138555014!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x997f0546471125%3A0x6244e1acc5c739c0!2sDra.%20Ana%20Lucia%20Vivas%2C%20Pediatra!5e0!3m2!1spt-BR!2sbr!4v1768930089734!5m2!1spt-BR!2sbr" width="600" height="500" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<footer class="bg-white dark:bg-background-dark border-t border-sage/10 py-16" id="contato">
+<div class="max-w-7xl mx-auto px-6 lg:px-10">
+<div class="grid md:grid-cols-4 gap-12 mb-12">
+<div class="col-span-1 md:col-span-1 flex flex-col gap-6">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary text-3xl"><img src="logo.jpg" alt="logo" id="logo"></span>
+<h2 class="text-medical-dark dark:text-white text-xl font-bold">Dra. Ana Lucia</h2>
+</div>
+<p class="text-gray-500 text-sm leading-relaxed">
+                        Atendimento especializado em pediatria geral e puericultura, com foco no desenvolvimento emocional e físico saudável.
+                    </p>
+</div>
+<div>
+<h4 class="font-bold mb-6">Links Rápidos</h4>
+<ul class="flex flex-col gap-4 text-sm text-gray-500">
+<li><a class="hover:text-primary transition-colors" href="#inicio">Início</a></li>
+    <li><a class="hover:text-primary transition-colors" href="#sobre">Sobre</a></li>
+<li><a class="hover:text-primary transition-colors" href="#depoimentos">Depoimentos</a></li>
+<li><a class="hover:text-primary transition-colors" href="#localizacao">Localização</a></li>
+<li><a class="hover:text-primary transition-colors" href="#contato">Contato</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-bold mb-6">Contato</h4>
+<ul class="flex flex-col gap-4 text-sm text-gray-500">
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-sage text-sm">location_on</span>
+<span>Consultório - R. Des. Izidro, 18 - 905 <br> Tijuca, Rio de Janeiro - RJ, 20521-160</span>
+</li>
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-sage text-sm">call</span>
+<span> (21) 97014-6564</span>
+</li>
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-sage text-sm">mail</span>
+<span>ana.vivas.consultorio@gmail.com</span>
+</li>
+</ul>
+</div>
+<div>
+<h4 class="font-bold mb-6">Horários</h4>
+<ul class="flex flex-col gap-2 text-sm text-gray-500">
+<li class="flex justify-between"><span>Terça</span> <span class="text-medical-dark font-medium">08h - 13h</span></li>
+<li class="flex justify-between"><span>Quarta</span> <span class="text-medical-dark font-medium">08h - 16h</span></li>
+<li class="flex justify-between"><span>Qui - Sex</span> <span class="text-medical-dark font-medium">13h - 18h</span></li>
+<li class="mt-4 pt-4 border-t border-sage/10 text-xs italic">Agendamentos via WhatsApp disponíveis 24h.</li>
+</ul>
+</div>
+</div>
+<div class="pt-12 border-t border-sage/10 flex flex-col md:flex-row justify-between items-center gap-6">
+<p class="text-xs text-gray-400">© 2026 Dra. Ana Lucia Vivas. Todos os direitos reservados. CRM-RJ 52786284.</p>
+<div class="flex gap-6" id="button">
+<a class="text-gray-400 hover:text-primary transition-colors" href="https://www.google.com/maps/place/Dra.+Ana+Lucia+Vivas,+Pediatra/@-22.9259851,-43.235554,17z/data=!3m1!4b1!4m6!3m5!1s0x997f0546471125:0x6244e1acc5c739c0!8m2!3d-22.9259901!4d-43.2329791!16s%2Fg%2F11fn4wchjt?entry=ttu&g_ep=EgoyMDI2MDExMy4wIKXMDSoASAFQAw%3D%3D"  target="_blank"><span class="material-symbols-outlined">public</span></a>
+<a class="text-gray-400 hover:text-primary transition-colors" href="https://www.instagram.com/anavivas_pediatra/" target="_blank"><span class="material-symbols-outlined">alternate_email</span></a>
+
+</div>
+</div>
+</div>
+</footer>
+<!-- WhatsApp Floating Button -->
+<a class="fixed bottom-8 right-8 size-16 bg-[#25D366] text-white rounded-full flex items-center justify-center shadow-2xl hover:scale-110 active:scale-95 transition-all z-50"  href="https://wa.me/5521970146564?text=Gostaria%20de%20agendar%20minha%20consulta,%20meu%20nome%20é%20" target="_blank">
+<svg class="size-8" fill="currentColor" viewbox="0 0 24 24">
+<path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"></path>
+</svg>
+</a>
+</body></html>
